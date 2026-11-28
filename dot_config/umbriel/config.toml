@@ -3,3 +3,6 @@
 
 [include]
 	files = ["modules/layouts.toml", "modules/outputs.toml", "modules/keybinds.toml"]
+
+[include.optional]
+files = ["noctalia.toml"]

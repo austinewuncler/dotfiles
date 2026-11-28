@@ -18,11 +18,11 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1620.0
-    cy = 1978.0
+    cx = 750.0
+    cy = 915.74072265625
     output = "eDP-1"
-    placement_height = 2160.0
-    placement_width = 3240.0
+    placement_height = 1000.0
+    placement_width = 1500.0
     rotation = 0.0
     type = "login_box"
 
@@ -50,3 +50,7 @@ enabled = true
 [theme]
 builtin = "Rosé Pine"
 mode = "auto"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "luciole", "umbriel" ]
+    community_ids = [ "zen-browser", "fastfetch", "yazi" ]
